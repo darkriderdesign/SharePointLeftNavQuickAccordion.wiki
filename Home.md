@@ -1,5 +1,6 @@
 ![](https://www.concurrency.com/getattachment/Blog/October-2017/AJAX,-CSS,-Damon,-Page-Load-,-Perceived-Usabilit/Accordion-(1).gif.aspx)
-Welcome to the SharePointLeftNavQuickAccordion wiki!
+
+# Welcome to the SharePointLeftNavQuickAccordion wiki!
 
 The reason for this project was to solve a real world example of Page Load times in SharePoint with Structural Navigation turned on in O365.
 
